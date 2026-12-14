@@ -23,6 +23,7 @@ jobs:
         with:
           channel: stable
       - run: flutter pub get
+      - run: flutter config --enable-web
       - run: flutter gen-l10n
       - run: flutter build web --release --base-href "/weather_qibla_compass/"
       - uses: actions/upload-pages-artifact@v3
